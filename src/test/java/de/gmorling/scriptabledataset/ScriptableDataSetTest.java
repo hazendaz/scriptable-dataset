@@ -52,6 +52,12 @@ class ScriptableDataSetTest {
     Statement statement;
 
     /**
+     * Instantiates a new scriptable data set test.
+     */
+    ScriptableDataSetTest() {
+    }
+
+    /**
      * Initialize connection.
      *
      * @throws Exception

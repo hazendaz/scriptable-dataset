@@ -18,6 +18,12 @@ public class JRubyScriptInvocationHandler implements ScriptInvocationHandler {
     /** The engine. */
     private ScriptEngine engine;
 
+    /**
+     * Instantiates a new j ruby script invocation handler.
+     */
+    public JRubyScriptInvocationHandler() {
+    }
+
     @Override
     public String getLanguageName() {
         return "jruby";

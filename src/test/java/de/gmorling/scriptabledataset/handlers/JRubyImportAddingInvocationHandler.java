@@ -11,6 +11,12 @@ import javax.script.ScriptEngine;
  */
 public class JRubyImportAddingInvocationHandler implements ScriptInvocationHandler {
 
+    /**
+     * Instantiates a new j ruby import adding invocation handler.
+     */
+    public JRubyImportAddingInvocationHandler() {
+    }
+
     @Override
     public String getLanguageName() {
         return "jruby";
